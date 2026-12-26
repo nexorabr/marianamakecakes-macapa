@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Mariana Make Cakes – Confeitaria e Doceria em Macapá</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Gabarito:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--cacau:#4a2616;--rosa:#e8a1b2;--rosa2:#f7d6de;--creme:#fff4ee;--ouro:#c98a3b}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:Gabarito,sans-serif;background:var(--creme);color:var(--cacau);font-size:17px;line-height:1.5}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Yeseva One',serif;font-weight:400;line-height:1.08}
+.w{padding:72px 22px;max-width:1160px;margin:0 auto}
+.btn{display:inline-block;background:var(--cacau);color:#fff;padding:15px 26px;border-radius:6px;text-decoration:none;font-weight:700}
+.btn.r{background:var(--rosa);color:var(--cacau)}
+.top{background:var(--cacau);color:var(--creme);display:grid;grid-template-columns:minmax(0,1fr)}
+.top .pic{aspect-ratio:3/4;max-height:78vh;width:100%}
+.top .pic img{width:100%;height:100%;object-fit:cover}
+.top .tx{padding:40px 22px 56px}
+.top small{color:var(--rosa);letter-spacing:.14em;text-transform:uppercase;font-weight:700;font-size:13px}
+.top h1{font-size:clamp(40px,11vw,76px);margin:14px 0 18px;color:#fff}
+.top h1 em{font-style:normal;color:var(--rosa)}
+.top p{max-width:32ch;margin-bottom:26px;color:#f3dfd6}
+.faixa{background:var(--rosa);padding:16px 22px;text-align:center;font-weight:700}
+.vit h2,.gal h2,.pedido h2,.duv h2,.dep h2{font-size:clamp(32px,8vw,52px);margin-bottom:12px}
+.sub{margin-bottom:34px;max-width:46ch}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:8px 8px 0 var(--rosa)}
+.card .pic{aspect-ratio:4/5;background:var(--rosa2)}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.ct{padding:20px 22px 24px}.ct h3{font-size:25px;margin-bottom:6px}.ct p{margin-bottom:16px}
+.mini{background:var(--rosa);color:var(--cacau);padding:11px 20px;border-radius:6px;text-decoration:none;font-weight:700;display:inline-block}
+.casa{background:var(--rosa);}
+.casa .w{display:grid;grid-template-columns:minmax(0,1fr);gap:30px;align-items:center}
+.casa .pic{aspect-ratio:4/3.4}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa h2{font-size:clamp(32px,8vw,52px);margin-bottom:14px}
+.gal .g{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.gal .pic{aspect-ratio:4/5}.gal .pic img{width:100%;height:100%;object-fit:cover}
+.dep{background:var(--cacau);color:var(--creme)}
+.dep blockquote{border-left:4px solid var(--rosa);padding:6px 0 6px 20px;margin-bottom:26px;font-size:21px}
+.dep cite{display:block;font-style:normal;font-size:15px;color:var(--rosa);margin-top:8px}
+.pedido{background:#fff}
+.pedido form{max-width:560px}
+fieldset{border:0;padding:0;margin:20px 0}legend{font-weight:700;margin-bottom:10px}
+fieldset label{display:block;padding:13px 16px;border:2px solid var(--rosa2);border-radius:6px;margin-bottom:8px;cursor:pointer}
+fieldset label:has(input[type=checkbox]:checked){background:var(--cacau);color:#fff;border-color:var(--cacau)}
+label:has(:focus-visible){outline:3px solid var(--ouro);outline-offset:2px}
+fieldset input{margin-right:10px}
+#det{width:100%;padding:13px;border:2px solid var(--rosa2);border-radius:6px;font:inherit;margin:8px 0 18px}
+[data-msg]{background:var(--creme);padding:14px;border-radius:6px;margin-bottom:18px}
+details{border-bottom:2px solid var(--rosa2);padding:18px 0}summary{font-weight:700;font-size:19px;cursor:pointer}details p{margin-top:10px}
+.hor{background:var(--cacau);color:var(--creme)}
+.hor .w{display:grid;grid-template-columns:minmax(0,1fr);gap:30px}
+.hor h2{font-size:clamp(32px,8vw,48px);margin-bottom:16px;color:#fff}
+.hor ul{list-style:none;padding:0}.hor li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #7a4a38}
+.hor b{color:var(--rosa)}
+footer{background:#2e170c;color:#f3dfd6;padding:26px 22px 110px;text-align:center;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:9;text-align:center;transform:translateY(170%);transition:transform .35s}
+.fixo.on{transform:none}
+@media(min-width:820px){
+.top{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:100vh;max-height:900px}
+.top .pic{max-height:none;height:100%;aspect-ratio:auto;order:2}.top .tx{align-self:center;padding:60px 6vw}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+.casa .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.gal .g{grid-template-columns:repeat(3,minmax(0,1fr))}
+.hor .w{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fixo{display:none}}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<header class="top"><div class="pic" data-entra="foto"><img src="img/rosa.jpg" alt="Cappuccino na xícara rosa" fetchpriority="high"></div>
+<div class="tx"><small data-abre="0">Confeitaria e Doceria · Macapá</small>
+<h1 data-abre="1">Mais que doces. <em>Momentos que ficam.</em></h1>
+<p data-abre="2">Café, torta, donut e sobremesa na Mariana Make Cakes. Veja o que tem e peça pelo WhatsApp.</p>
+<div data-cta-topo data-abre="3"><a data-btn class="btn r" href="https://wa.me/5596981187791?text=Oi%2C%20Mariana%20Make%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div></div></header>
+<div class="faixa">Nota 4,5 no Google · 168 avaliações</div>
+<section class="vit"><div class="w"><h2>O que tem na casa</h2><p class="sub">Toque em "Pedir este" e a mensagem já sai pronta no WhatsApp. Os valores a gente passa na conversa.</p><div class="cards">
+<article class="card"><div class="pic" data-entra="foto"><img src="img/rosa.jpg" alt="Cappuccino na xícara rosa" loading="lazy"></div><div class="ct"><h3>Cappuccino na xícara rosa</h3><p>A xícara de barro com o rosa da casa.</p><a data-btn class="mini" href="https://wa.me/5596981187791?text=Oi%2C%20Mariana%20Make%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cappuccino%20na%20x%C3%ADcara%20rosa.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div class="pic" data-entra="foto"><img src="img/decorado.jpg" alt="Cappuccino decorado" loading="lazy"></div><div class="ct"><h3>Cappuccino decorado</h3><p>Desenho feito na espuma, na xícara com o M da Mariana.</p><a data-btn class="mini" href="https://wa.me/5596981187791?text=Oi%2C%20Mariana%20Make%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Cappuccino%20decorado.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div class="pic" data-entra="foto"><img src="img/torta.jpg" alt="Torta" loading="lazy"></div><div class="ct"><h3>Torta</h3><p>Servida em prato preto, com enfeite vermelho.</p><a data-btn class="mini" href="https://wa.me/5596981187791?text=Oi%2C%20Mariana%20Make%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Torta.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div class="pic" data-entra="foto"><img src="img/taca.jpg" alt="Taça de sobremesa" loading="lazy"></div><div class="ct"><h3>Taça de sobremesa</h3><p>Servida na taça com alça rosa.</p><a data-btn class="mini" href="https://wa.me/5596981187791?text=Oi%2C%20Mariana%20Make%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Ta%C3%A7a%20de%20sobremesa.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div class="pic" data-entra="foto"><img src="img/drink.jpg" alt="Drink de copo alto" loading="lazy"></div><div class="ct"><h3>Drink de copo alto</h3><p>Vermelho vivo, com canudo preto.</p><a data-btn class="mini" href="https://wa.me/5596981187791?text=Oi%2C%20Mariana%20Make%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Drink%20de%20copo%20alto.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div class="pic" data-entra="foto"><img src="img/donut.jpg" alt="Donut" loading="lazy"></div><div class="ct"><h3>Donut</h3><p>Cobertura rosa com confeitos coloridos, no prato branco.</p><a data-btn class="mini" href="https://wa.me/5596981187791?text=Oi%2C%20Mariana%20Make%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Donut.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="card"><div class="pic" data-entra="foto"><img src="img/sobremesa.jpg" alt="Sobremesa" loading="lazy"></div><div class="ct"><h3>Sobremesa</h3><p>Servida em prato preto, na mesa da casa.</p><a data-btn class="mini" href="https://wa.me/5596981187791?text=Oi%2C%20Mariana%20Make%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20pedir%3A%20Sobremesa.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir este</a></div></article>
+</div></div></section>
+<section class="casa"><div class="w"><div class="pic" data-entra="foto"><img src="img/fachada.jpg" alt="Fachada rosa da Mariana Make Cakes" loading="lazy"></div><div data-entra="sobe"><h2>A casa rosa da Av. Feliciano Coelho</h2><p>Ingredientes selecionados e qualidade que se sente: é o que a casa diz de si. Venha tomar um café, escolher uma sobremesa e ficar um pouco.</p></div></div></section>
+<section class="gal"><div class="w"><h2>Direto da mesa</h2><p class="sub">Um pouco do que sai da cozinha.</p><div class="g"><div class="pic" data-entra="foto"><img src="img/mesa.jpg" alt="Mesa com cafés, donut e sanduíche" loading="lazy"></div><div class="pic" data-entra="foto"><img src="img/brinde.jpg" alt="Brinde com latte e drink" loading="lazy"></div><div class="pic" data-entra="foto"><img src="img/taca-inteira.jpg" alt="Drink, taça e sobremesa na mesa" loading="lazy"></div><div class="pic" data-entra="foto"><img src="img/torta.jpg" alt="Torta" loading="lazy"></div><div class="pic" data-entra="foto"><img src="img/decorado.jpg" alt="Cappuccino decorado" loading="lazy"></div></div></div></section>
+<section class="dep"><div class="w"><h2>Quem deu 5 estrelas</h2>
+<blockquote>Estes doces são uma maravilha! Tudo fresquinho, delicioso e com um atendimento excelente. Super recomendo!<cite>Gustavo M. · no Google</cite></blockquote>
+<blockquote>Amo os doces e salgados desse lugar, são perfeitos!<cite>Elliana M. · no Google</cite></blockquote></div></section>
+<section class="pedido"><div class="w"><h2>Monte o seu pedido</h2><p class="sub">Marque o que quer e envie. Sai tudo escrito no WhatsApp.</p>
+<form data-pedido="5596981187791" data-oi="Oi, Mariana Make Cakes! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Qual o valor?">
+<fieldset><legend>O que vai hoje?</legend><label><input type="checkbox" value="Cappuccino na xícara rosa">Cappuccino na xícara rosa</label><label><input type="checkbox" value="Cappuccino decorado">Cappuccino decorado</label><label><input type="checkbox" value="Torta">Torta</label><label><input type="checkbox" value="Taça de sobremesa">Taça de sobremesa</label><label><input type="checkbox" value="Drink de copo alto">Drink de copo alto</label><label><input type="checkbox" value="Donut">Donut</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Mariana Make Cakes! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5596981187791" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><h2>Dúvidas</h2>
+<details><summary>Como faço o pedido?</summary><p>Marque os itens acima e toque em enviar: a conversa abre no WhatsApp com tudo escrito.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Qual o horário?</summary><p>De segunda a sábado, das 13h às 20h. Domingo fechado.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Dá sim: Av. Feliciano Coelho, 365 A, bairro Trem, Macapá.</p></details></div></section>
+<section class="hor"><div class="w"><div><h2>Horário</h2><ul><li><span>Segunda a sábado</span><b>13h às 20h</b></li><li><span>Domingo</span><b>Fechado</b></li></ul></div><div><h2>Onde estamos</h2><p>Av. Feliciano Coelho, 365 A, Trem<br>Macapá – AP, 68901-025</p><p style="margin-top:18px"><a data-btn class="btn r" href="https://wa.me/5596981187791?text=Oi%2C%20Mariana%20Make%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div></div></section>
+<footer>Mariana Make Cakes · Macapá – AP</footer>
+<a class="fixo btn r" id="fixo" data-btn href="https://wa.me/5596981187791?text=Oi%2C%20Mariana%20Make%20Cakes%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fixo').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
